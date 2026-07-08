@@ -15,20 +15,20 @@ class ExceptionA extends Exception{
                     throw new ExceptionA("This is ExceptionA");
                 }
                 catch(Exception e) {
-                    System.out.println("Caught:"+e.getMessage());
+                    System.out.println("Caught: "+e.getMessage());
                 }
                 try {
                     throw new ExceptionB("This is ExceptionB");
                 }
                 catch(Exception e)
                 {
-                    System.out.println("Caught:"+e.getMessage());
+                    System.out.println("Caught: "+e.getMessage());
                 }
                 try{
                     throw new java.io.IOException("This is an IOException");
                 }
                 catch(Exception e){
-                    System.out.println("Caught:"+e.getMessage());
+                    System.out.println("Caught: "+e.getMessage());
                 }
                 try{
                     String nullString=null;
